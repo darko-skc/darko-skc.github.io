@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Carlos Lopez Cordova — Informe de Reconocimiento</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="grid-bg"></div>
+
+<div class="statusbar">
+  <div class="brand">carlos<span>@</span>ofensiva<span>:~$</span></div>
+  <div class="status-right">
+    <div class="scan-progress"><div class="scan-progress-fill" id="scanFill"></div></div>
+    <div><span class="status-dot"></span>DISPONIBLE PARA NUEVOS RETOS</div>
+  </div>
+</div>
+
+<nav class="sidenav" id="sidenav">
+  <a href="#perfil" data-label="perfil"><span class="dot"></span><span class="lbl">perfil</span></a>
+  <a href="#experiencia" data-label="experiencia"><span class="dot"></span><span class="lbl">experiencia</span></a>
+  <a href="#hallazgo" data-label="hallazgo crítico"><span class="dot"></span><span class="lbl">hallazgo crítico</span></a>
+  <a href="#proyectos" data-label="proyectos"><span class="dot"></span><span class="lbl">proyectos</span></a>
+  <a href="#habilidades" data-label="habilidades"><span class="dot"></span><span class="lbl">habilidades</span></a>
+  <a href="#certificaciones" data-label="certificaciones"><span class="dot"></span><span class="lbl">certificaciones</span></a>
+  <a href="#contacto" data-label="contacto"><span class="dot"></span><span class="lbl">contacto</span></a>
+</nav>
+
+<!-- HERO -->
+<div class="hero container" id="inicio">
+  <div class="terminal">
+    <div class="terminal-head">
+      <span class="tdot"></span><span class="tdot"></span><span class="tdot"></span>
+      <span class="tpath">recon.sh — analizando objetivo</span>
+    </div>
+    <div class="terminal-body" id="termBody"></div>
+  </div>
+
+  <div class="hero-below">
+    <a href="mailto:alfonsolopez.cordova04@gmail.com" class="btn primary">Contactar por correo</a>
+    <a href="https://github.com/darko-skc" class="btn">github.com/darko-skc</a>
+  </div>
+
+  <div class="scrolldown">
+    <div class="chevrons">
+      <svg width="14" height="8" viewBox="0 0 14 8"><path d="M1 1L7 7L13 1" stroke="#8B93A1" stroke-width="1.6" fill="none"/></svg>
+      <svg width="14" height="8" viewBox="0 0 14 8"><path d="M1 1L7 7L13 1" stroke="#8B93A1" stroke-width="1.6" fill="none"/></svg>
+    </div>
+    scroll para continuar el análisis
+  </div>
+</div>
+
+<!-- PERFIL -->
+<section id="perfil">
+  <div class="container">
+    <div class="eyebrow">01 — resumen ejecutivo</div>
+    <h2 class="section-title reveal">Perfil profesional</h2>
+    <div class="perfil-grid">
+      <div class="perfil-text reveal">
+        <p>Especialista en <strong>pentesting web, APIs y Active Directory</strong>, con experiencia práctica en explotación de servicios (Redis, IIS), post-explotación en entornos Windows (Kerberos, gMSA, Pass-the-Hash) y análisis de seguridad en integraciones de pasarelas de pago en producción.</p>
+        <p>Certificado en <strong>4 programas de ciberseguridad ofensiva</strong> (CEHPC, eJPTv2, eWPTv2, eCPPTv3). Autor de herramientas open-source de seguridad ofensiva publicadas en GitHub.</p>
+        <p>Enfocado en <strong>OWASP Top 10</strong>, análisis de lógica de negocio y reporte responsable de vulnerabilidades críticas.</p>
+      </div>
+      <div class="stat-panel reveal">
+        <div class="stat-row"><span class="k">UBICACIÓN</span><span class="v">Lima, Perú</span></div>
+        <div class="stat-row"><span class="k">CERTIFICACIONES</span><span class="v">4 activas</span></div>
+        <div class="stat-row"><span class="k">HERRAMIENTAS OSS</span><span class="v">4 publicadas</span></div>
+        <div class="stat-row"><span class="k">HALLAZGOS CRÍTICOS</span><span class="v">1 reportado</span></div>
+        <div class="stat-row"><span class="k">EXPERIENCIA EN TI</span><span class="v">~5 años</span></div>
+        <div class="stat-row"><span class="k">IDIOMAS</span><span class="v">ES / EN técnico</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCIA -->
+<section id="experiencia">
+  <div class="container">
+    <div class="eyebrow">02 — línea de tiempo</div>
+    <h2 class="section-title reveal">Experiencia profesional</h2>
+    <p class="section-desc reveal">Del soporte técnico de campo a la seguridad ofensiva en producción: cada rol sumó una capa distinta de comprensión de la infraestructura que hoy se pone a prueba.</p>
+
+    <div id="expList">
+      <div class="exp-item current reveal">
+        <div class="exp-head">
+          <div><span class="exp-role">Technical Support Specialist</span><br><span class="exp-org">Tismart SAC</span></div>
+          <span class="exp-date">May 2023 — Actualidad</span>
+        </div>
+        <ul class="exp-list">
+          <li>Identifiqué y reporté de forma responsable una vulnerabilidad crítica de tipo Business Logic Flaw con impacto financiero en producción, mediante análisis de flujos de pago, callbacks e IPN de una pasarela de pago.</li>
+          <li>Brindé soporte técnico especializado en la integración segura de pasarelas de pago: validación de transacciones, reembolsos y callbacks.</li>
+          <li>Implementé y di soporte a integraciones en 3 plataformas CMS (WordPress, Shopify, Wix) y desarrollos a medida en PHP, Flask y Django.</li>
+          <li>Identifiqué riesgos comunes de seguridad en integraciones web (exposición de claves, validación insuficiente, errores de configuración) durante troubleshooting backend.</li>
+        </ul>
+      </div>
+
+      <div class="exp-item reveal">
+        <div class="exp-head">
+          <div><span class="exp-role">Operador de Manos Remotas</span><br><span class="exp-org">Telefónica Ingeniería de Seguridad</span></div>
+          <span class="exp-date">Oct 2022 — Feb 2023</span>
+        </div>
+        <ul class="exp-list">
+          <li>Gestioné backups empresariales críticos mediante cintas LTO6 y LTO7, garantizando la continuidad de datos de infraestructura sensible.</li>
+          <li>Coordiné accesos físicos a Data Centers y ejecuté solicitudes presenciales bajo protocolos de seguridad estrictos.</li>
+          <li>Administré control de accesos y seguimiento de tickets mediante Remedy.</li>
+        </ul>
+      </div>
+
+      <div class="exp-item reveal">
+        <div class="exp-head">
+          <div><span class="exp-role">Soporte Técnico N1</span><br><span class="exp-org">Fractalia Perú S.A.</span></div>
+          <span class="exp-date">Ago 2022 — Oct 2022</span>
+        </div>
+        <ul class="exp-list">
+          <li>Analicé incidencias en infraestructura de red sobre equipos Cisco IOS XE/XR y Huawei, sentando las bases para la detección de configuraciones inseguras.</li>
+          <li>Revisé comandos y estados de red en entornos críticos, aplicando procedimientos de operación segura.</li>
+        </ul>
+      </div>
+
+      <div class="exp-item reveal">
+        <div class="exp-head">
+          <div><span class="exp-role">Soporte de TI</span><br><span class="exp-org">Magitech E.I.R.L.</span></div>
+          <span class="exp-date">Sep 2021 — Ago 2022</span>
+        </div>
+        <ul class="exp-list">
+          <li>Brindé soporte técnico integral a usuarios finales, diagnosticando y resolviendo incidencias de hardware y software.</li>
+          <li>Ejecuté mantenimiento preventivo y correctivo de equipos de cómputo, reduciendo el tiempo de inactividad.</li>
+        </ul>
+      </div>
+
+      <div class="exp-item reveal">
+        <div class="exp-head">
+          <div><span class="exp-role">Soporte Técnico</span><br><span class="exp-org">Lukape SAC</span></div>
+          <span class="exp-date">Dic 2018 — Oct 2020</span>
+        </div>
+        <ul class="exp-list">
+          <li>Diagnostiqué y reparé a nivel de placa fallas físicas y electrónicas en dispositivos móviles.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HALLAZGO CRITICO -->
+<section id="hallazgo">
+  <div class="container">
+    <div class="eyebrow">03 — hallazgo destacado</div>
+    <h2 class="section-title reveal">Divulgación responsable en producción</h2>
+    <p class="section-desc reveal">Un ejemplo real de trabajo: identificación y reporte de una falla de lógica de negocio con impacto financiero directo, siguiendo un proceso de divulgación responsable.</p>
+
+    <div class="finding-card reveal">
+      <div class="finding-top">
+        <span class="sev-badge">SEVERIDAD: CRÍTICA</span>
+        <span class="status-badge">✓ REPORTADO RESPONSABLEMENTE</span>
+      </div>
+      <h3>Business Logic Flaw en pasarela de pago (impacto financiero)</h3>
+      <p>Durante el soporte a integraciones de pago en producción, se identificó una falla en la lógica de negocio del flujo de transacciones que permitía un impacto financiero no autorizado. El hallazgo se originó de un análisis detallado de los flujos de pago, callbacks e IPN (Instant Payment Notification) de la pasarela.</p>
+      <p>El caso fue reportado siguiendo un proceso de divulgación responsable, priorizando la remediación antes que la explotación, y documentado con evidencia técnica para el equipo correspondiente.</p>
+      <div class="finding-meta">
+        <div><div class="k">Vector</div><div class="v">Lógica de negocio / flujo de pagos</div></div>
+        <div><div class="k">Componentes</div><div class="v">Callbacks, IPN, reembolsos</div></div>
+        <div><div class="k">Metodología</div><div class="v">Análisis manual de flujo</div></div>
+        <div><div class="k">Resultado</div><div class="v">Divulgación responsable</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROYECTOS -->
+<section id="proyectos">
+  <div class="container">
+    <div class="eyebrow">04 — arsenal open-source</div>
+    <h2 class="section-title reveal">Herramientas publicadas en GitHub</h2>
+    <p class="section-desc reveal">Herramientas propias, escritas para resolver problemas reales de pentesting: post-explotación en Active Directory, explotación de servicios y operación de shells.</p>
+
+    <div class="proj-grid">
+      <div class="proj-card reveal">
+        <div class="proj-head"><span class="proj-name">GMSAdump</span><span class="proj-lang">Python</span></div>
+        <p class="proj-desc">Extrae credenciales (NT Hash, claves AES-128/256) de cuentas gMSA en Active Directory explotando el permiso ReadGMSAPassword. Soporta autenticación Kerberos, NTLM y Pass-the-Hash.</p>
+        <a class="proj-link" href="https://github.com/darko-skc/GMSAdump" target="_blank" rel="noopener">github.com/darko-skc/GMSAdump ↗</a>
+      </div>
+      <div class="proj-card reveal">
+        <div class="proj-head"><span class="proj-name">RedisKeyInjector</span><span class="proj-lang">Python</span></div>
+        <p class="proj-desc">Script de explotación que aprovecha configuraciones inseguras de Redis para inyectar claves SSH y obtener acceso no autorizado al sistema.</p>
+        <a class="proj-link" href="https://github.com/darko-skc/RedisKeyInjector" target="_blank" rel="noopener">github.com/darko-skc/RedisKeyInjector ↗</a>
+      </div>
+      <div class="proj-card reveal">
+        <div class="proj-head"><span class="proj-name">go-iis-shortname-scanner</span><span class="proj-lang">Go</span></div>
+        <p class="proj-desc">Escáner multiplataforma (Windows/Linux/macOS) para la vulnerabilidad IIS Tilde Enumeration, con escaneo multi-hilo configurable y soporte de proxy.</p>
+        <a class="proj-link" href="https://github.com/darko-skc/go-iis-shortname-scanner" target="_blank" rel="noopener">github.com/darko-skc/go-iis-shortname-scanner ↗</a>
+      </div>
+      <div class="proj-card reveal">
+        <div class="proj-head"><span class="proj-name">nicol</span><span class="proj-lang">Go</span></div>
+        <p class="proj-desc">Orquestador TCP concurrente para operaciones de pentesting: administración robusta de múltiples shells simultáneas, aislamiento de buffers, modo raw y corrección de terminales legacy.</p>
+        <a class="proj-link" href="https://github.com/darko-skc/nicol" target="_blank" rel="noopener">github.com/darko-skc/nicol ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HABILIDADES -->
+<section id="habilidades">
+  <div class="container">
+    <div class="eyebrow">05 — matriz de capacidades</div>
+    <h2 class="section-title reveal">Habilidades técnicas</h2>
+    <p class="section-desc reveal">Organizadas por dominio. Selecciona una categoría para inspeccionarla.</p>
+
+    <div class="skill-tabs reveal" id="skillTabs">
+      <button class="skill-tab active" data-target="skill-ofensiva">Seguridad Ofensiva</button>
+      <button class="skill-tab" data-target="skill-herramientas">Herramientas</button>
+      <button class="skill-tab" data-target="skill-sistemas">Sistemas &amp; Redes</button>
+      <button class="skill-tab" data-target="skill-desarrollo">Desarrollo</button>
+      <button class="skill-tab" data-target="skill-pagos">Pagos &amp; Seguridad de Apps</button>
+    </div>
+
+    <div class="skill-panels reveal">
+      <div class="skill-panel active" id="skill-ofensiva">
+        <div class="chip-row">
+          <span class="chip">Pentesting Web y APIs</span>
+          <span class="chip">OWASP Top 10</span>
+          <span class="chip">Análisis de Lógica de Negocio</span>
+          <span class="chip">Active Directory (Kerberos, gMSA, Pass-the-Hash)</span>
+          <span class="chip">Interceptación y Análisis de Tráfico</span>
+          <span class="chip">Explotación de Servicios</span>
+        </div>
+      </div>
+      <div class="skill-panel" id="skill-herramientas">
+        <div class="chip-row">
+          <span class="chip">Burp Suite</span><span class="chip">Nmap</span><span class="chip">Metasploit</span>
+          <span class="chip">Gobuster</span><span class="chip">Feroxbuster</span><span class="chip">SQLMap</span>
+          <span class="chip">Hydra</span><span class="chip">Netcat</span><span class="chip">Impacket</span>
+        </div>
+      </div>
+      <div class="skill-panel" id="skill-sistemas">
+        <div class="chip-row">
+          <span class="chip">Linux (Debian, Ubuntu, Arch)</span>
+          <span class="chip">Cisco (Layer 2/3)</span>
+          <span class="chip">TCP/IP</span><span class="chip">VLANs</span><span class="chip">Routing</span>
+        </div>
+      </div>
+      <div class="skill-panel" id="skill-desarrollo">
+        <div class="chip-row">
+          <span class="chip">Python</span><span class="chip">Go</span><span class="chip">PHP</span>
+          <span class="chip">Flask</span><span class="chip">Django</span>
+          <span class="chip">Bash Scripting</span><span class="chip">Git / GitHub</span>
+        </div>
+      </div>
+      <div class="skill-panel" id="skill-pagos">
+        <div class="chip-row">
+          <span class="chip">Análisis de Integraciones Backend</span>
+          <span class="chip">Flujos de Pago (IPN)</span>
+          <span class="chip">Callbacks</span><span class="chip">Reembolsos</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICACIONES -->
+<section id="certificaciones">
+  <div class="container">
+    <div class="eyebrow">06 — credenciales verificadas</div>
+    <h2 class="section-title reveal">Certificaciones en ciberseguridad</h2>
+    <p class="section-desc reveal">Cuatro certificaciones ofensivas activas, cubriendo desde fundamentos hasta pentesting profesional avanzado.</p>
+
+    <div class="cert-grid">
+      <div class="cert-card reveal">
+        <div class="cert-code">CEHPC</div>
+        <div class="cert-name">Certified Ethical Hacker</div>
+        <div class="cert-org">CertiProf</div>
+        <div class="cert-check">✓ credencial verificable</div>
+      </div>
+      <div class="cert-card reveal">
+        <div class="cert-code">eJPTv2</div>
+        <div class="cert-name">eLearnSecurity Junior Penetration Tester</div>
+        <div class="cert-org">INE</div>
+        <div class="cert-check">✓ credencial verificable</div>
+      </div>
+      <div class="cert-card reveal">
+        <div class="cert-code">eWPTv2</div>
+        <div class="cert-name">eLearnSecurity Web Application Penetration Tester</div>
+        <div class="cert-org">INE</div>
+        <div class="cert-check">✓ credencial verificable</div>
+      </div>
+      <div class="cert-card reveal">
+        <div class="cert-code">eCPPTv3</div>
+        <div class="cert-name">eLearnSecurity Certified Professional Penetration Tester</div>
+        <div class="cert-org">INE</div>
+        <div class="cert-check">✓ credencial verificable</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCACION + IDIOMAS -->
+<section id="educacion">
+  <div class="container">
+    <div class="eyebrow">07 — formación</div>
+    <h2 class="section-title reveal">Educación e idiomas</h2>
+
+    <div class="edu-card reveal" style="margin-bottom:40px;">
+      <div>
+        <div class="name">Técnico en Administración de Redes y Comunicaciones</div>
+        <div class="sub">CIBERTEC — Lima, Perú</div>
+      </div>
+      <div class="date">2018 — 2021</div>
+    </div>
+
+    <div class="reveal">
+      <div class="lang-row">
+        <div class="lang-item">
+          <div class="name">Español</div>
+          <div class="lang-bar"><div class="lang-bar-fill" style="width:100%;"></div></div>
+          <div class="level">Nativo</div>
+        </div>
+        <div class="lang-item">
+          <div class="name">Inglés</div>
+          <div class="lang-bar"><div class="lang-bar-fill" style="width:65%;"></div></div>
+          <div class="level">Nivel técnico (lectura y documentación)</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto">
+  <div class="container">
+    <div class="contact-panel reveal">
+      <div class="eyebrow" style="justify-content:center;">08 — fin del informe</div>
+      <h2>¿Listo para la siguiente fase del engagement?</h2>
+      <p>Disponible para roles de pentesting, seguridad ofensiva y análisis de vulnerabilidades. Escríbeme y coordinamos una conversación.</p>
+      <div class="contact-links">
+        <a class="btn primary" href="mailto:alfonsolopez.cordova04@gmail.com">✉ alfonsolopez.cordova04@gmail.com</a>
+        <a class="btn" href="https://github.com/darko-skc" target="_blank" rel="noopener">⌥ github.com/darko-skc</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  Carlos Alfonso Lopez Cordova · Lima, Perú · 2026
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

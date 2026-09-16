@@ -1,15 +1,18 @@
 // ---- Terminal typewriter sequence ----
   const termLines = [
-    {type:'cmd', prompt:'root@recon', text:'whois --target "Carlos Alfonso Lopez Cordova"'},
-    {type:'out', text:'[ok]'},
+    {type:'out', text:'<span class="tag-open">[ALERTA]</span> enlace degradado — reintentando conexión…'},
+    {type:'blank'},
+    {type:'cmd', prompt:'root@ruinas', text:'whois --target "Carlos Alfonso Lopez Cordova"'},
+    {type:'out', text:'[ok] enlace estabilizado'},
     {type:'kv', k:'nombre', v:'Carlos Alfonso Lopez Cordova'},
     {type:'kv', k:'rol', v:'Especialista en Ciberseguridad Ofensiva'},
     {type:'kv', k:'enfoque', v:'Pentesting Web · API · Active Directory'},
     {type:'kv', k:'ubicación', v:'Lima, Perú'},
-    {type:'cmd', prompt:'root@recon', text:'cat certificaciones.txt | wc -l'},
+    {type:'cmd', prompt:'root@ruinas', text:'cat certificaciones.txt | wc -l'},
     {type:'out', text:'4  <span class="highlight">// CEHPC · eJPTv2 · eWPTv2 · eCPPTv3</span>'},
-    {type:'cmd', prompt:'root@recon', text:'grep -i "critical" hallazgos.log'},
+    {type:'cmd', prompt:'root@ruinas', text:'grep -i "critical" hallazgos.log'},
     {type:'out', text:'<span class="tag-open">[CRITICAL]</span> Business Logic Flaw — pasarela de pago — reportado responsablemente'},
+    {type:'out', text:'<span class="tag-open">[CRITICAL]</span> Web Skimming en checkout de e-commerce (LATAM)'},
     {type:'blank'},
     {type:'out', text:'scan completo. desplázate para ver el informe →'},
   ];
@@ -90,9 +93,10 @@
   document.addEventListener('scroll', updateProgress, {passive:true});
   updateProgress();
 
-  // ---- Side nav active section tracking ----
+  // ---- Side nav active section tracking + breadcrumb ----
   const navLinks = document.querySelectorAll('#sidenav a');
   const sections = Array.from(navLinks).map(l => document.querySelector(l.getAttribute('href'))).filter(Boolean);
+  const breadcrumbCurrent = document.getElementById('breadcrumbCurrent');
   const navObserver = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
       const id = '#' + entry.target.id;
@@ -101,6 +105,7 @@
       if(entry.isIntersecting){
         navLinks.forEach(l => l.classList.remove('active'));
         link.classList.add('active');
+        if(breadcrumbCurrent) breadcrumbCurrent.textContent = link.dataset.crumb || link.textContent;
       }
     });
   }, {threshold:0.4});
@@ -115,5 +120,34 @@
       panels.forEach(p => p.classList.remove('active'));
       tab.classList.add('active');
       document.getElementById(tab.dataset.target).classList.add('active');
+    });
+  });
+
+  // ---- Case log accordion ----
+  const caseEntries = document.querySelectorAll('.case-entry');
+  caseEntries.forEach(entry => {
+    const btn = entry.querySelector('.case-summary');
+    const body = entry.querySelector('.case-body');
+    if(entry.classList.contains('open')){
+      body.style.maxHeight = body.scrollHeight + 'px';
+    }
+    btn.addEventListener('click', () => {
+      const isOpen = entry.classList.contains('open');
+      if(isOpen){
+        body.style.maxHeight = body.scrollHeight + 'px';
+        requestAnimationFrame(() => { body.style.maxHeight = '0px'; });
+        entry.classList.remove('open');
+        btn.setAttribute('aria-expanded', 'false');
+      } else {
+        entry.classList.add('open');
+        btn.setAttribute('aria-expanded', 'true');
+        body.style.maxHeight = body.scrollHeight + 'px';
+      }
+    });
+  });
+
+  window.addEventListener('resize', () => {
+    document.querySelectorAll('.case-entry.open .case-body').forEach(body => {
+      body.style.maxHeight = body.scrollHeight + 'px';
     });
   });
